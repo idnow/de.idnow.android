@@ -19,6 +19,35 @@
 
 
 
+### VideoIdent 9.7.17 & eID 3.5.9 - (1st December 2026)
+
+### 🚀 Improvements
+
+- **VIP SDK**: Use kotlin lib to load pdf
+- **eID SDK**: Use kotlin lib to load pdf
+- **eID SDK**: Update Authada to 4.28.1
+
+---
+
+### 🐞 Fixes
+- **VIP SDK**: Fix truncated text during agent call
+- **eID SDK**: Fix crash in some edge cases
+
+
+### VideoIdent 9.7.16 & eID 3.5.8 - (1st October 2026)
+
+### 🚀 Improvements
+
+- **VIP SDK**: Improve R8/proguard optimization
+- **VIP SDK**: Improve the reconnection after a network loss on agent call
+
+---
+
+### 🐞 Fixes
+- **VIP SDK**: Fix crash on VI with camera change on custom steps
+- **eID SDK**: Fix crash in some edge cases
+
+
 ### VideoIdent 9.7.15 & eID 3.5.7 - (7 September 2026)
 
 ### 🚀 Improvements
