@@ -87,7 +87,7 @@ dependencies {
     implementation(files("libs/idnow-android-sdk-x.x.x.aar"))
     implementation(files("libs/idnow-android-eid-sdk-x.x.x.aar"))
     implementation(“com.governikus:ausweisapp:2.4.1”)
-    implementation("de.authada.library:aal:4.24.4")
+    implementation("de.authada.library:aal:4.28.1")
 } 
 ```
 

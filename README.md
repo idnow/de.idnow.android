@@ -132,15 +132,15 @@ dependencies {
     //Additional dependencies needed
     
     //BouncyCastle: use the one adapted to the jdk you are using
-    implementation ("org.bouncycastle:bcprov-jdk15to18:1.83")
-    implementation ("org.bouncycastle:bctls-jdk15to18:1.83")
-    implementation ("org.bouncycastle:bcutil-jdk15to18:1.83")
+    implementation ("org.bouncycastle:bcprov-jdk15to18:1.87")
+    implementation ("org.bouncycastle:bctls-jdk15to18:1.87")
+    implementation ("org.bouncycastle:bcutil-jdk15to18:1.87")
     
     //For eID with Governikus
     implementation ("com.governikus:ausweisapp:2.4.1")
     
     //For eID with Authada (ask for maven credentials)
-    implementation group: 'de.authada.library', name: 'aal', version: '4.24.4'
+    implementation ("de.authada.library:aal:4.28.1")
     
 }
 ```
@@ -202,7 +202,7 @@ dependencies {
     //needed if eID is used
     implementation files('libs/idnow-android-eid-sdk-x.x.x.aar')
     implementation(“com.governikus:ausweisapp:2.4.0”)
-    implementation("de.authada.library:aal:4.24.4")
+    implementation("de.authada.library:aal:4.28.1")
 }
 ```
 
